@@ -1,11 +1,34 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microfrontends + Flexbox</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    #app {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+  </style>
 </head>
 <body>
-    <h1>¡Bienvenido a mi página!</h1>
-    <p>Este es un ejemplo de archivo HTML.</p>
+  <div id="app">
+    <div id="header"></div>
+    <div id="content"></div>
+    <div id="footer"></div>
+  </div>
+
+  <!-- Importamos los microfrontends -->
+  <script type="module" src="./header.js"></script>
+  <script type="module" src="./content.js"></script>
+  <script type="module" src="./footer.js"></script>
 </body>
+</html>

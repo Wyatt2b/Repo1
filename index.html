@@ -3,32 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Microfrontends + Flexbox</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-    #app {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-  </style>
+  <title>Dashboard Microfrontends</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div id="app">
-    <div id="header"></div>
-    <div id="content"></div>
-    <div id="footer"></div>
+  <div id="app" class="layout">
+    <aside id="navbar"></aside>
+    <main id="dashboard"></main>
+    <aside id="notifications"></aside>
   </div>
 
-  <!-- Importamos los microfrontends -->
-  <script type="module" src="./header.js"></script>
-  <script type="module" src="./content.js"></script>
-  <script type="module" src="./footer.js"></script>
+  <!-- Importamos microfrontends -->
+  <script type="module" src="./navbar.js"></script>
+  <script type="module" src="./dashboard.js"></script>
+  <script type="module" src="./notifications.js"></script>
 </body>
 </html>
